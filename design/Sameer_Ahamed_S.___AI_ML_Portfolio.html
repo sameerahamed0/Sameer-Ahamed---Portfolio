@@ -1,0 +1,1126 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sameer Ahamed S. — AI/ML Engineer | Computer Vision &amp; Data Engineering</title>
+  <meta name="description" content="Portfolio of Sameer Ahamed S., AI &amp; Data Science graduate specializing in Machine Learning, Deep Learning, Computer Vision, and Data Engineering.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16a75c46de6b5828===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#25D9C3',
+        'on-primary': '#00201C',
+        'secondary': '#648CFF',
+        'on-secondary': '#00174B',
+        'electric-cyan': '#25D9C3',
+        'soft-blue': '#648CFF',
+        'surface': '#0B1220',
+        'on-surface': '#F5F7FA',
+        'surface-secondary': '#111C2E',
+        'on-surface-secondary': '#F5F7FA',
+        'surface-card': '#17243A',
+        'on-surface-card': '#F5F7FA',
+        'on-surface-muted': '#A7B4C7',
+        'cyan-tint': '#003731',
+        'on-cyan-tint': '#59FAE3',
+        'blue-tint': '#002979',
+        'on-blue-tint': '#DBE1FF',
+        'outline': '#2A3040',
+        'outline-variant': '#22314C',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.7px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Subtle cyan glow and reveal-on-scroll (opacity + transform only) */
+    .card-glow:hover {
+      box-shadow: 0 12px 32px -12px rgba(37, 217, 195, 0.16);
+    }
+
+    .reveal-item {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.45s cubic-bezier(0.2, 0, 0, 1), transform 0.45s cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
+      <nav aria-label="Primary Navigation" class="max-w-6xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="inline-flex items-center gap-2.5 text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+          <span class="font-headline text-title-md tracking-tight" data-design-text-token="title-md">Sameer Ahamed S.</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-6">
+          <a href="#about" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#experience" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#education" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="#contact" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg transition-opacity duration-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-lg">Hire Me</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-card text-on-surface-card border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-surface-secondary border-t border-outline-variant px-5 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="#about" class="mobile-nav-link py-2 font-body text-body-md text-on-surface hover:text-primary">About</a>
+          <a href="#skills" class="mobile-nav-link py-2 font-body text-body-md text-on-surface hover:text-primary">Skills</a>
+          <a href="#projects" class="mobile-nav-link py-2 font-body text-body-md text-on-surface hover:text-primary">Projects</a>
+          <a href="#experience" class="mobile-nav-link py-2 font-body text-body-md text-on-surface hover:text-primary">Experience</a>
+          <a href="#education" class="mobile-nav-link py-2 font-body text-body-md text-on-surface hover:text-primary">Education &amp; Certifications</a>
+          <a href="#contact" class="mobile-nav-link py-2 font-body text-body-md text-primary font-medium">Contact Me</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section aria-label="Introduction" class="relative border-b border-outline-variant bg-surface">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 py-14 md:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Copy & CTAs -->
+            <div class="lg:col-span-7 flex flex-col items-start gap-6">
+              <!-- Availability Indicator -->
+              <!-- COMPONENT: chip-with-icon -->
+              <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-tint text-on-cyan-tint font-label text-label-md">
+                <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+                <span data-design-text-token="label-md">Open to AI/ML Engineering Opportunities</span>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <p class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">
+                  Sameer Ahamed S. · AI/ML Engineer | Computer Vision | Deep Learning | Data Science
+                </p>
+
+                <!-- COMPONENT: typography-display -->
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
+                  Building Intelligent Systems That Solve Real-World Problems.
+                </h1>
+              </div>
+
+              <!-- COMPONENT: typography-body -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">
+                AI &amp; Data Science graduate with hands-on experience building machine learning pipelines, computer vision systems, and data-driven applications. Passionate about developing practical AI solutions and intelligent systems.
+              </p>
+
+              <!-- Primary & Secondary Actions -->
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <!-- COMPONENT: button-primary -->
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-body text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg">View My Projects</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <!-- COMPONENT: button-with-icon -->
+                <button id="open-resume-modal" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-surface-card text-on-surface-card border border-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-lg">Download Resume</span>
+                </button>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-surface-secondary text-on-surface-secondary border border-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary">
+                  <span data-design-text-token="label-lg">Contact Me</span>
+                </a>
+              </div>
+
+              <!-- Social Links Row -->
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="https://github.com/sameerahamed0" target="_blank" rel="noopener noreferrer" aria-label="Sameer Ahamed S. on GitHub" class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded bg-surface-secondary border border-outline-variant text-on-surface-muted hover:text-primary hover:border-primary transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                  </svg>
+                  <span class="font-label text-label-md" data-design-text-token="label-md">GitHub</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/sameer-ahamed-s-405485278/" target="_blank" rel="noopener noreferrer" aria-label="Sameer Ahamed S. on LinkedIn" class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded bg-surface-secondary border border-outline-variant text-on-surface-muted hover:text-secondary hover:border-secondary transition-colors duration-state-change">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                  <span class="font-label text-label-md" data-design-text-token="label-md">LinkedIn</span>
+                </a>
+
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-muted">
+                  <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">location_on</span>
+                  <span>Bengaluru, India</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Right Column: Profile Portrait -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end">
+              <div class="w-full max-w-sm bg-surface-card border border-outline-variant rounded-lg p-3 card-glow transition-colors duration-state-change hover:border-primary">
+                <div class="overflow-hidden rounded-md bg-surface-secondary aspect-square">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKRV20j7N1vaesZBGNzOq0GTD7WmNgGFCq-163qejGbXpT0JoA6i4ChTT0KVsMuypbz21yjdCoOPBOwfBZiZXyj5xRPFKGNOCAz64g5Fx9r59qf7vbTT8gt02BQaTBbi6rVLOoLH8U40KW5wrjP6ORi-drKOikLm8WswQAYwa875x96L2uByqBlbuSAoDBbDQOsD1r10R6xeYIITdqoIxDmuWMx-GO0DtfWxl3eNumRMG8JH01v89HZGZ9" alt="Sameer Ahamed S., AI and ML Engineer" class="w-full h-full object-cover object-top" data-stitch-original-src="824b2095ed8ea0e9===../../uploads/whatsapp-image-2026-12-05-at-11-43-45-pm-0e6111.jpg">
+                </div>
+                <div class="pt-4 pb-1 px-1 flex items-center justify-between gap-3">
+                  <div>
+                    <p class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Sameer Ahamed S.</p>
+                    <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">B.Tech (Hons) AI &amp; Data Science</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-blue-tint text-on-blue-tint font-label text-label-md tabular-nums shrink-0 whitespace-nowrap" data-design-text-token="label-md">
+                    CGPA 8.2
+                  </span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section id="about" class="bg-surface-secondary border-b border-outline-variant py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+            <div class="lg:col-span-7 flex flex-col gap-5">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">About Me</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  Engineering Practical AI &amp; Data Systems
+                </h2>
+              </div>
+
+              <div class="flex flex-col gap-4 max-w-prose">
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  I&#39;m Sameer Ahamed S., an Artificial Intelligence and Data Science graduate passionate about building intelligent applications using Machine Learning, Deep Learning, Computer Vision, and Data Engineering.
+                </p>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  I have experience working on AI/ML projects, data preprocessing pipelines, model training, evaluation, data analytics, and real-world problem-solving.
+                </p>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  My interests include Generative AI, Retrieval-Augmented Generation, autonomous AI agents, computer vision, and scalable data systems.
+                </p>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  I enjoy learning new technologies and transforming technical ideas into practical applications.
+                </p>
+              </div>
+            </div>
+
+            <!-- Professional Highlights -->
+            <div class="lg:col-span-5">
+              <div class="bg-surface-card border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+                <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">Professional Highlights</h3>
+                <ul class="flex flex-col gap-3">
+                  <li class="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0 mt-0.5" aria-hidden="true">school</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">B.Tech Honors in Artificial Intelligence &amp; Data Science.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0 mt-0.5" aria-hidden="true">workspace_premium</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">6 Months AI/Data Science Apprenticeship.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant">
+                    <span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" aria-hidden="true">work_history</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">3 Internship Experiences.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0 mt-0.5" aria-hidden="true">article</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Published Research Project.</span>
+                  </li>
+                  <li class="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant">
+                    <span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5" aria-hidden="true">hub</span>
+                    <span class="font-body text-body-md text-on-surface" data-design-text-token="body-md">Hands-on AI and Data Engineering Projects.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS SECTION -->
+      <section id="skills" class="bg-surface border-b border-outline-variant py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Technical Stack</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Core Capabilities &amp; Tools
+              </h2>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-muted max-w-md" data-design-text-token="body-sm">
+              End-to-end engineering across data pipelines, classical machine learning, deep neural networks, and real-time computer vision.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+            <!-- 1. Programming -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-cyan-tint text-on-cyan-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Programming</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Python</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">SQL</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">PostgreSQL</span>
+              </div>
+            </article>
+
+            <!-- 2. Machine Learning -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-blue-tint text-on-blue-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">query_stats</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Machine Learning</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Scikit-learn</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Regression</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Classification</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Clustering</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Time Series Forecasting</span>
+              </div>
+            </article>
+
+            <!-- 3. Deep Learning -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-cyan-tint text-on-cyan-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">neurology</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Deep Learning</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">PyTorch</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">TensorFlow</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Keras</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Neural Networks</span>
+              </div>
+            </article>
+
+            <!-- 4. Computer Vision -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-blue-tint text-on-blue-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Computer Vision</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">OpenCV</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">YOLO</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Object Detection</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Face Recognition</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Real-Time Video Analytics</span>
+              </div>
+            </article>
+
+            <!-- 5. Data Engineering -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-cyan-tint text-on-cyan-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">database</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Data Engineering</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Pandas</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">NumPy</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">ETL Pipelines</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Apache Parquet</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Google BigQuery</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Data Validation</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Feature Engineering</span>
+              </div>
+            </article>
+
+            <!-- 6. Data Analytics -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-blue-tint text-on-blue-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Data Analytics</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Power BI</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Advanced Excel</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Matplotlib</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Seaborn</span>
+              </div>
+            </article>
+
+            <!-- 7. Generative AI -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-cyan-tint text-on-cyan-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Generative AI</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Generative AI</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">RAG fundamentals</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">LLM applications</span>
+              </div>
+            </article>
+
+            <!-- 8. Tools & Cloud -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded bg-blue-tint text-on-blue-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">cloud</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Tools &amp; Cloud</h3>
+              </header>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Git</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">GitHub</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Jupyter Notebook</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">Google Colab</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">AWS</span>
+                <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface" data-design-text-token="label-md">IBM Cloud</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURED PROJECTS SECTION -->
+      <section id="projects" class="bg-surface-secondary border-b border-outline-variant py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="flex flex-col gap-2 mb-10">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Featured Engineering Work</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Production Pipelines &amp; Computer Vision Systems
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-8">
+
+            <!-- PROJECT 01: RETAILPULSE -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-card border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-6 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <div class="flex flex-wrap items-center gap-3">
+                    <span class="font-label text-label-md text-primary" data-design-text-token="label-md">PROJECT 01 · DATA ENGINEERING</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-cyan-tint text-on-cyan-tint font-label text-label-md" data-design-text-token="label-md">Medallion Architecture</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">
+                    RETAILPULSE – E-COMMERCE DATA ENGINEERING PIPELINE
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-muted max-w-prose" data-design-text-token="body-md">
+                    An end-to-end data engineering project built using the Brazilian Olist e-commerce dataset.
+                  </p>
+                </div>
+
+                <a href="https://github.com/sameerahamed0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-secondary border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">GitHub Profile</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </header>
+
+              <!-- Visual Pipeline Architecture -->
+              <div class="bg-surface border border-outline-variant rounded-md p-4 md:p-5">
+                <p class="font-label text-label-md text-on-surface-muted mb-3 uppercase tracking-wider" data-design-text-token="label-md">Pipeline Architecture</p>
+                <div class="flex flex-wrap items-center gap-2 md:gap-3">
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Raw CSV</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Bronze</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Silver</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-cyan-tint border border-primary font-label text-label-md text-on-cyan-tint">Gold</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-blue-tint border border-secondary font-label text-label-md text-on-blue-tint">BigQuery</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-primary">Analytics</span>
+                </div>
+              </div>
+
+              <!-- Key Contributions -->
+              <div>
+                <h4 class="font-title text-title-md text-on-surface-card mb-3" data-design-text-token="title-md">Key Contributions</h4>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Built a Bronze-Silver-Gold data architecture.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Developed data transformation pipelines using Python and Pandas.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Stored processed datasets using Apache Parquet.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Integrated Google BigQuery for analytical storage.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Implemented data quality validation and financial reconciliation.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Created analytics-ready dimensional and fact tables.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Expandable Case Study Details -->
+              <div id="case-study-retailpulse" class="hidden pt-4 border-t border-outline-variant">
+                <div class="bg-surface rounded-md p-4 border border-outline-variant flex flex-col gap-2">
+                  <p class="font-title text-title-md text-on-surface">Architecture &amp; Data Modeling Notes</p>
+                  <p class="font-body text-body-sm text-on-surface-muted">
+                    Raw Olist CSV files are ingested into the Bronze layer, standardized and validated in Silver (handling nulls, schema enforcement, and financial reconciliation), and modeled into dimensional and fact tables in the Gold layer stored as Apache Parquet before loading into Google BigQuery for downstream analytics.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Python</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Pandas</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Apache Parquet</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Google BigQuery</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">SQL</span>
+                </div>
+
+                <button type="button" data-toggle-target="case-study-retailpulse" aria-expanded="false" class="case-study-toggle inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:underline">
+                  <span>View Architecture Notes</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- PROJECT 02: YOLO-MINESAFE -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-card border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-6 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <div class="flex flex-wrap items-center gap-3">
+                    <span class="font-label text-label-md text-primary" data-design-text-token="label-md">PROJECT 02 · COMPUTER VISION</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-blue-tint text-on-blue-tint font-label text-label-md" data-design-text-token="label-md">Published in IJSART</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">
+                    YOLO-MINESAFE – MINING WORKER FALL DETECTION AND ALERT SYSTEM
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-muted max-w-prose" data-design-text-token="body-md">
+                    A real-time computer vision system designed to detect abnormal falls and improve worker safety in hazardous mining environments.
+                  </p>
+                </div>
+
+                <a href="https://github.com/sameerahamed0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-secondary border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">GitHub Profile</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </header>
+
+              <!-- Visual Workflow -->
+              <div class="bg-surface border border-outline-variant rounded-md p-4 md:p-5">
+                <p class="font-label text-label-md text-on-surface-muted mb-3 uppercase tracking-wider" data-design-text-token="label-md">Real-Time Inference Workflow</p>
+                <div class="flex flex-wrap items-center gap-2 md:gap-3">
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Camera Feed</span>
+                  <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Frame Processing</span>
+                  <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-blue-tint border border-secondary font-label text-label-md text-on-blue-tint">YOLO Detection</span>
+                  <span class="material-symbols-outlined text-[18px] text-secondary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface">Fall Analysis</span>
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">arrow_forward</span>
+                  <span class="px-3 py-1.5 rounded bg-cyan-tint border border-primary font-label text-label-md text-on-cyan-tint">Emergency Alert</span>
+                </div>
+              </div>
+
+              <!-- Key Contributions -->
+              <div>
+                <h4 class="font-title text-title-md text-on-surface-card mb-3" data-design-text-token="title-md">Key Contributions</h4>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Implemented YOLO-based object detection.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Used OpenCV for real-time video processing.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Developed fall detection and posture analysis logic.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Implemented fall confirmation logic.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Integrated automated email and SMS alerts.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Published research in IJSART.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div id="case-study-minesafe" class="hidden pt-4 border-t border-outline-variant">
+                <div class="bg-surface rounded-md p-4 border border-outline-variant flex flex-col gap-2">
+                  <p class="font-title text-title-md text-on-surface">Safety Logic &amp; Alerting</p>
+                  <p class="font-body text-body-sm text-on-surface-muted">
+                    Continuous video frames are captured via OpenCV, passed through YOLOv8 for worker detection, and evaluated with posture and fall confirmation logic to filter transient motion before dispatching automated email and SMS emergency alerts through a Flask backend.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Python</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">YOLOv8</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">OpenCV</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Deep Learning</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Computer Vision</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Flask</span>
+                </div>
+
+                <button type="button" data-toggle-target="case-study-minesafe" aria-expanded="false" class="case-study-toggle inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:underline">
+                  <span>View System Notes</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">expand_more</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- PROJECT 03: AI ATTENDANCE MANAGEMENT SYSTEM -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-card border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-6 card-glow transition-colors duration-state-change hover:border-primary">
+              <header class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <div class="flex flex-wrap items-center gap-3">
+                    <span class="font-label text-label-md text-primary" data-design-text-token="label-md">PROJECT 03 · FACE RECOGNITION</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-cyan-tint text-on-cyan-tint font-label text-label-md" data-design-text-token="label-md">Demonstrated at CMTI, Bengaluru</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface-card" data-design-text-token="headline-md">
+                    AI ATTENDANCE MANAGEMENT SYSTEM
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-muted max-w-prose" data-design-text-token="body-md">
+                    A face-recognition-based attendance management application developed using OpenCV and Machine Learning.
+                  </p>
+                </div>
+
+                <a href="https://github.com/sameerahamed0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-secondary border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">GitHub Profile</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </a>
+              </header>
+
+              <!-- Key Contributions -->
+              <div>
+                <h4 class="font-title text-title-md text-on-surface-card mb-3" data-design-text-token="title-md">Key Contributions</h4>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Implemented face detection and recognition.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Developed image preprocessing workflows.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Worked on detection and recognition accuracy optimization.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5 font-body text-body-md text-on-surface-muted">
+                    <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-1" aria-hidden="true">check_circle</span>
+                    <span>Demonstrated the working system at CMTI, Bengaluru.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <footer class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Python</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">OpenCV</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Machine Learning</span>
+                  <span class="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted">Computer Vision</span>
+                </div>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PROFESSIONAL EXPERIENCE TIMELINE -->
+      <section id="experience" class="bg-surface border-b border-outline-variant py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="flex flex-col gap-2 mb-12">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Career Timeline</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Professional Experience
+            </h2>
+          </div>
+
+          <div class="relative pl-6 md:pl-8 border-l border-outline-variant flex flex-col gap-8">
+
+            <!-- Role 1 -->
+            <article class="relative bg-surface-card border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <span class="absolute -left-[31px] md:-left-[39px] top-7 w-3 h-3 rounded-full bg-primary ring-4 ring-surface" aria-hidden="true"></span>
+              <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">Data Science with AI Apprentice</h3>
+                  <p class="font-body text-body-md text-primary" data-design-text-token="body-md">BDreamz Global Solutions (Besant Technologies)</p>
+                </div>
+                <span class="font-label text-label-md text-on-surface-muted bg-surface-secondary px-3 py-1 rounded-full border border-outline-variant self-start sm:self-center" data-design-text-token="label-md">
+                  June 2026 – November 2026
+                </span>
+              </header>
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2.5"><span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span>Collected, cleaned, and validated datasets.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span>Assisted in building Machine Learning and AI models.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span>Performed data preprocessing and feature engineering.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span>Collaborated on practical data science projects.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-primary mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span><span>Presented findings through visualizations.</span></li>
+              </ul>
+            </article>
+
+            <!-- Role 2 -->
+            <article class="relative bg-surface-card border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <span class="absolute -left-[31px] md:-left-[39px] top-7 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface" aria-hidden="true"></span>
+              <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">Data Analytics Intern</h3>
+                  <p class="font-body text-body-md text-secondary" data-design-text-token="body-md">VDart Academy</p>
+                </div>
+                <span class="font-label text-label-md text-on-surface-muted bg-surface-secondary px-3 py-1 rounded-full border border-outline-variant self-start sm:self-center" data-design-text-token="label-md">
+                  July 2025
+                </span>
+              </header>
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Performed data cleaning and analysis using Python and SQL.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Created interactive Power BI dashboards.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Supported business reporting and data quality analysis.</span></li>
+              </ul>
+            </article>
+
+            <!-- Role 3 -->
+            <article class="relative bg-surface-card border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <span class="absolute -left-[31px] md:-left-[39px] top-7 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface" aria-hidden="true"></span>
+              <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">Data Science Intern</h3>
+                  <p class="font-body text-body-md text-secondary" data-design-text-token="body-md">FutureWise</p>
+                </div>
+                <span class="font-label text-label-md text-on-surface-muted bg-surface-secondary px-3 py-1 rounded-full border border-outline-variant self-start sm:self-center" data-design-text-token="label-md">
+                  August 2024 – September 2024
+                </span>
+              </header>
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Built data preprocessing pipelines.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Performed feature engineering.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Trained and evaluated machine learning models.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Worked on model performance tuning.</span></li>
+              </ul>
+            </article>
+
+            <!-- Role 4 -->
+            <article class="relative bg-surface-card border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <span class="absolute -left-[31px] md:-left-[39px] top-7 w-3 h-3 rounded-full bg-secondary ring-4 ring-surface" aria-hidden="true"></span>
+              <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">AI &amp; ML Intern</h3>
+                  <p class="font-body text-body-md text-secondary" data-design-text-token="body-md">Svasti Technology Solutions</p>
+                </div>
+                <span class="font-label text-label-md text-on-surface-muted bg-surface-secondary px-3 py-1 rounded-full border border-outline-variant self-start sm:self-center" data-design-text-token="label-md">
+                  January 2024
+                </span>
+              </header>
+              <ul class="flex flex-col gap-2 text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Worked on end-to-end machine learning workflows.</span></li>
+                <li class="flex items-start gap-2.5"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span><span>Performed data preparation, model training, and validation.</span></li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION & CERTIFICATIONS -->
+      <section id="education" class="bg-surface-secondary border-b border-outline-variant py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Education -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Academic Foundation</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  Education
+                </h2>
+              </div>
+
+              <article class="bg-surface-card border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+                <div class="w-10 h-10 rounded bg-cyan-tint text-on-cyan-tint flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <h3 class="font-title text-title-lg text-on-surface-card" data-design-text-token="title-lg">
+                    B.Tech (Honors) – Artificial Intelligence &amp; Data Science
+                  </h3>
+                  <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">
+                    M.A.M. College of Engineering and Technology, Anna University
+                  </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-outline-variant">
+                  <span class="px-3 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface tabular-nums">2022 – 2026</span>
+                  <span class="px-3 py-1 rounded-full bg-cyan-tint text-on-cyan-tint font-label text-label-md tabular-nums">CGPA: 8.2</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Certifications -->
+            <div class="lg:col-span-7 flex flex-col gap-5">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Verified Credentials</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  Certifications
+                </h2>
+              </div>
+
+              <div class="grid grid-cols-1 gap-3">
+                <article class="bg-surface-card border border-outline-variant rounded-md px-5 py-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">verified</span>
+                    <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">Cisco Python Essentials 2</h3>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface-muted shrink-0">Cisco · 2026</span>
+                </article>
+
+                <article class="bg-surface-card border border-outline-variant rounded-md px-5 py-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">verified</span>
+                    <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">AWS Academy Cloud Foundations</h3>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface-muted shrink-0">AWS Academy · 2026</span>
+                </article>
+
+                <article class="bg-surface-card border border-outline-variant rounded-md px-5 py-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[20px] text-secondary shrink-0" aria-hidden="true">verified</span>
+                    <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">IBM Cloud Computing Fundamentals</h3>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface-muted shrink-0">IBM · 2026</span>
+                </article>
+
+                <article class="bg-surface-card border border-outline-variant rounded-md px-5 py-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[20px] text-primary shrink-0" aria-hidden="true">verified</span>
+                    <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">IBM Generative AI in Action</h3>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface-muted shrink-0">IBM · 2024</span>
+                </article>
+
+                <article class="bg-surface-card border border-outline-variant rounded-md px-5 py-4 flex items-center justify-between gap-4 hover:border-primary transition-colors duration-state-change">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-[20px] text-secondary shrink-0" aria-hidden="true">verified</span>
+                    <h3 class="font-title text-title-md text-on-surface-card" data-design-text-token="title-md">IBM Journey to Cloud</h3>
+                  </div>
+                  <span class="font-label text-label-md text-on-surface-muted shrink-0">IBM · 2024</span>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="bg-surface py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-5 md:px-8 reveal-item">
+          <div class="bg-surface-card border border-outline-variant rounded-xl p-8 md:p-12 flex flex-col gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+              <div class="lg:col-span-7 flex flex-col gap-4">
+                <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Get In Touch</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                  Let&#39;s Build Something Intelligent.
+                </h2>
+                <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                  I&#39;m always interested in connecting with people, exploring innovative AI solutions, and discussing opportunities in AI/ML Engineering.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                  <a href="mailto:sameeahamed1@gmail.com" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-body text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                    <span data-design-text-token="label-lg">Send Me an Email</span>
+                  </a>
+
+                  <a href="https://www.linkedin.com/in/sameer-ahamed-s-405485278/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-surface-secondary text-on-surface-secondary border border-outline-variant font-body text-label-lg hover:border-secondary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Connect on LinkedIn</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                  </a>
+
+                  <a href="https://github.com/sameerahamed0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-surface-secondary text-on-surface-secondary border border-outline-variant font-body text-label-lg hover:border-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Explore My GitHub</span>
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Direct Contact Details -->
+              <div class="lg:col-span-5 bg-surface-secondary border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Direct Contact</h3>
+
+                <a href="mailto:sameeahamed1@gmail.com" class="flex items-center gap-3 text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">mail</span>
+                  <span class="font-body text-body-md">sameeahamed1@gmail.com</span>
+                </a>
+
+                <a href="tel:+918870928999" class="flex items-center gap-3 text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">call</span>
+                  <span class="font-label text-label-md tabular-nums">+91-8870928999</span>
+                </a>
+
+                <div class="flex items-center gap-3 text-on-surface-muted">
+                  <span class="material-symbols-outlined text-[20px] text-secondary" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-md">Bengaluru, India</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-secondary border-t border-outline-variant py-8">
+      <div class="max-w-6xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">
+          Sameer Ahamed S. · AI/ML Engineer Portfolio
+        </p>
+
+        <a href="#top" aria-label="Back to top" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded bg-surface-card border border-outline-variant font-label text-label-md text-on-surface-muted hover:text-primary hover:border-primary transition-colors duration-state-change">
+          <span>Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Resume Summary Modal (shown when Download Resume is clicked) -->
+  <div id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" class="hidden fixed inset-0 z-50 bg-surface/80 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="w-full max-w-lg bg-surface-card border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <h3 id="resume-modal-title" class="font-headline text-headline-md text-on-surface">Resume — Sameer Ahamed S.</h3>
+          <p class="font-body text-body-sm text-on-surface-muted">AI/ML Engineer · Bengaluru, India</p>
+        </div>
+        <button id="close-resume-modal" type="button" aria-label="Close resume dialog" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-secondary border border-outline-variant text-on-surface-muted hover:text-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <p class="font-body text-body-md text-on-surface-muted">
+        Attach your PDF resume to the workspace to link direct file download, or reach out directly via email to request the latest copy.
+      </p>
+
+      <div class="bg-surface-secondary border border-outline-variant rounded p-4 flex flex-col gap-2 font-body text-body-sm text-on-surface">
+        <p><strong>Education:</strong> B.Tech (Hons) AI &amp; Data Science · CGPA 8.2 (2022–2026)</p>
+        <p><strong>Focus:</strong> Machine Learning, Deep Learning, Computer Vision, Data Engineering</p>
+        <p><strong>Experience:</strong> BDreamz Global Solutions, VDart Academy, FutureWise, Svasti Technology Solutions</p>
+      </div>
+
+      <div class="flex flex-wrap justify-end gap-3 pt-2">
+        <a href="mailto:sameeahamed1@gmail.com?subject=Resume%20Request%20-%20Sameer%20Ahamed%20S." class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-body text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+          <span>Request PDF via Email</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          menuToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var navLinks = mobileMenu.querySelectorAll('.mobile-nav-link');
+        for (var i = 0; i < navLinks.length; i++) {
+          navLinks[i].addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          });
+        }
+      }
+
+      // Case study expandable details
+      var toggles = document.querySelectorAll('.case-study-toggle');
+      for (var j = 0; j < toggles.length; j++) {
+        toggles[j].addEventListener('click', function () {
+          var targetId = this.getAttribute('data-toggle-target');
+          var target = document.getElementById(targetId);
+          if (!target) return;
+          var isHidden = target.classList.contains('hidden');
+          target.classList.toggle('hidden');
+          this.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          var icon = this.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.textContent = isHidden ? 'expand_less' : 'expand_more';
+          }
+        });
+      }
+
+      // Resume modal
+      var openResume = document.getElementById('open-resume-modal');
+      var closeResume = document.getElementById('close-resume-modal');
+      var resumeModal = document.getElementById('resume-modal');
+      if (openResume && resumeModal) {
+        openResume.addEventListener('click', function () {
+          resumeModal.classList.remove('hidden');
+        });
+      }
+      if (closeResume && resumeModal) {
+        closeResume.addEventListener('click', function () {
+          resumeModal.classList.add('hidden');
+        });
+        resumeModal.addEventListener('click', function (e) {
+          if (e.target === resumeModal) {
+            resumeModal.classList.add('hidden');
+          }
+        });
+      }
+
+      // Subtle reveal on scroll
+      if ('IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+        var observer = new IntersectionObserver(function (entries) {
+          for (var k = 0; k < entries.length; k++) {
+            if (entries[k].isIntersecting) {
+              entries[k].target.classList.add('is-visible');
+              observer.unobserve(entries[k].target);
+            }
+          }
+        }, { threshold: 0.08 });
+
+        var items = document.querySelectorAll('.reveal-item');
+        for (var m = 0; m < items.length; m++) {
+          observer.observe(items[m]);
+        }
+      }
+    })();
+  </script>
+
+
+</body></html>
