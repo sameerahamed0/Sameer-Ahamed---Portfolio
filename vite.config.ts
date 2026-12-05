@@ -30,6 +30,15 @@ export default defineConfig(() => {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
+          const indexHtmlPath = path.join(distDir, 'index.html');
+          if (fs.existsSync(indexHtmlPath)) {
+            const version = Date.now().toString(36);
+            const html = fs
+              .readFileSync(indexHtmlPath, 'utf8')
+              .replace('./assets/app.js', `./assets/app.js?v=${version}`)
+              .replace('./assets/index.css', `./assets/index.css?v=${version}`);
+            fs.writeFileSync(indexHtmlPath, html, 'utf8');
+          }
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {

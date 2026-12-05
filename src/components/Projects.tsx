@@ -67,7 +67,7 @@ export function Projects() {
   };
 
   return (
-    <section id="projects" className="bg-surface-secondary border-b border-outline-variant py-16 md:py-20">
+    <section id="projects" className="bg-surface-secondary border-b border-white/10 py-16 md:py-20 section-ambient">
       <div className="max-w-6xl mx-auto px-5 md:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
           <div className="flex flex-col gap-2">
@@ -82,7 +82,7 @@ export function Projects() {
           <div
             role="tablist"
             aria-label="Filter projects by discipline"
-            className="inline-flex items-center gap-1 p-1 rounded-md bg-surface border border-outline-variant self-start md:self-auto"
+            className="inline-flex items-center gap-1 p-1 rounded-full glass-island self-start md:self-auto"
           >
             {(['All', 'Data Engineering', 'Computer Vision'] as const).map((tab) => {
               const active = filter === tab;
@@ -93,10 +93,10 @@ export function Projects() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => setFilter(tab)}
-                  className={`px-3 py-1.5 rounded font-label text-label-md transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                  className={`px-3.5 py-1.5 rounded-full font-label text-label-md transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                     active
-                      ? 'bg-surface-card text-primary border border-outline-variant'
-                      : 'text-on-surface-muted hover:text-on-surface border border-transparent'
+                      ? 'bg-white/14 text-primary shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] font-semibold'
+                      : 'text-on-surface-muted hover:text-on-surface hover:bg-white/[0.06]'
                   }`}
                 >
                   {tab === 'All' ? 'All Projects' : tab}
@@ -115,7 +115,7 @@ export function Projects() {
             return (
               <article
                 key={project.id}
-                className="bg-surface-card border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col gap-6 card-glow hover:border-primary"
+                className="glass-island rounded-3xl p-6 md:p-8 flex flex-col gap-6 card-glow"
               >
                 <header className="flex flex-col md:flex-row md:items-start justify-between gap-4">
                   <div className="flex flex-col gap-2">
@@ -124,8 +124,8 @@ export function Projects() {
                       <span
                         className={`px-2.5 py-0.5 rounded-full font-label text-label-md ${
                           project.badgeTone === 'cyan'
-                            ? 'bg-cyan-tint text-on-cyan-tint'
-                            : 'bg-blue-tint text-on-blue-tint'
+                            ? 'bg-cyan-tint text-on-cyan-tint border border-primary/25'
+                            : 'bg-blue-tint text-on-blue-tint border border-secondary/25'
                         }`}
                       >
                         {project.badge}
@@ -137,42 +137,19 @@ export function Projects() {
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                    {project.paperUrl && (
-                      <>
-                        <button
-                          type="button"
-                          onClick={() => setActivePaperProject(project)}
-                          className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-blue-tint border border-secondary text-on-blue-tint hover:bg-secondary/25 font-body text-label-lg shrink-0 whitespace-nowrap transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
-                        >
-                          <FileText className="w-[18px] h-[18px]" aria-hidden="true" />
-                          <span>Read Paper</span>
-                        </button>
-                        <a
-                          href={project.paperUrl}
-                          download={project.paperFileName ?? 'research-paper.pdf'}
-                          className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-secondary border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 whitespace-nowrap transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                        >
-                          <Download className="w-[18px] h-[18px]" aria-hidden="true" />
-                          <span>Paper PDF</span>
-                        </a>
-                      </>
-                    )}
-
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-surface-secondary border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 whitespace-nowrap transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                    >
-                      <span>GitHub Profile</span>
-                      <ArrowUpRight className="w-[18px] h-[18px]" aria-hidden="true" />
-                    </a>
-                  </div>
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.06] border border-white/12 text-on-surface hover:border-primary hover:text-primary font-body text-label-lg shrink-0 whitespace-nowrap transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                  >
+                    <span>GitHub Profile</span>
+                    <ArrowUpRight className="w-[18px] h-[18px]" aria-hidden="true" />
+                  </a>
                 </header>
 
                 {project.pipeline && project.pipelineLabel && (
-                  <div className="bg-surface border border-outline-variant rounded-md p-4 md:p-5">
+                  <div className="bg-white/[0.03] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] rounded-2xl p-4 md:p-5">
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                       <p className="font-label text-label-md text-on-surface-muted uppercase tracking-wider">
                         {project.pipelineLabel}
@@ -207,13 +184,53 @@ export function Projects() {
                       })}
                     </div>
                     {selectedStage && (
-                      <div className="mt-3 pt-3 border-t border-outline-variant font-body text-body-sm text-on-surface-muted">
+                      <div className="mt-3 pt-3 border-t border-white/10 font-body text-body-sm text-on-surface-muted">
                         <span className="font-label text-label-md text-primary mr-2">
                           {selectedStage.label}:
                         </span>
                         <span>{selectedStage.detail}</span>
                       </div>
                     )}
+                  </div>
+                )}
+
+                {project.paperUrl && (
+                  <div className="bg-white/[0.04] border border-secondary/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.10)] rounded-2xl p-4 md:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <div className="flex items-start gap-3.5 min-w-0">
+                      <div className="w-10 h-10 rounded-xl bg-blue-tint border border-secondary/35 text-on-blue-tint flex items-center justify-center shrink-0 mt-0.5">
+                        <FileText className="w-5 h-5" aria-hidden="true" />
+                      </div>
+                      <div className="flex flex-col gap-1 min-w-0">
+                        <span className="font-label text-label-md text-secondary uppercase tracking-wider">
+                          Published Research Paper · {project.paperVenue}
+                        </span>
+                        <p className="font-title text-title-md text-on-surface">
+                          {project.paperTitle}
+                        </p>
+                        <p className="font-body text-body-sm text-on-surface-muted">
+                          Full 5-page publication PDF available to preview or download.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => setActivePaperProject(project)}
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-tint border border-secondary text-on-blue-tint hover:bg-secondary/25 font-body text-label-lg shrink-0 whitespace-nowrap transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+                      >
+                        <FileText className="w-[18px] h-[18px]" aria-hidden="true" />
+                        <span>Read Paper</span>
+                      </button>
+                      <a
+                        href={project.paperUrl}
+                        download={project.paperFileName ?? 'research-paper.pdf'}
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-on-primary hover:opacity-90 font-body text-label-lg shrink-0 whitespace-nowrap transition-opacity duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      >
+                        <Download className="w-[18px] h-[18px]" aria-hidden="true" />
+                        <span>Download PDF</span>
+                      </a>
+                    </div>
                   </div>
                 )}
 
@@ -236,20 +253,20 @@ export function Projects() {
                 </div>
 
                 {project.notesTitle && project.notesBody && isExpanded && (
-                  <div className="pt-4 border-t border-outline-variant">
-                    <div className="bg-surface rounded-md p-4 border border-outline-variant flex flex-col gap-2">
+                  <div className="pt-4 border-t border-white/10">
+                    <div className="bg-surface/75 rounded-lg p-4 border border-white/10 flex flex-col gap-2">
                       <p className="font-title text-title-md text-on-surface">{project.notesTitle}</p>
                       <p className="font-body text-body-sm text-on-surface-muted">{project.notesBody}</p>
                     </div>
                   </div>
                 )}
 
-                <footer className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-outline-variant">
+                <footer className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-white/10">
                   <div className="flex flex-wrap gap-2">
                     {project.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface-muted"
+                        className="px-2.5 py-1 rounded-full bg-surface/65 border border-white/10 font-label text-label-md text-on-surface-muted"
                       >
                         {tech}
                       </span>

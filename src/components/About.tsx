@@ -21,7 +21,7 @@ function renderHighlightIcon(icon: HighlightItem['icon'], accent: HighlightItem[
 
 export function About() {
   return (
-    <section id="about" className="bg-surface-secondary border-b border-outline-variant py-16 md:py-20">
+    <section id="about" className="bg-surface-secondary border-b border-white/10 py-16 md:py-20 section-ambient">
       <div className="max-w-6xl mx-auto px-5 md:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 flex flex-col gap-5">
@@ -42,13 +42,13 @@ export function About() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="bg-surface-card border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+            <div className="glass-island rounded-2xl p-6 flex flex-col gap-4 card-glow">
               <h3 className="font-title text-title-lg text-on-surface-card">Professional Highlights</h3>
               <ul className="flex flex-col gap-3">
                 {HIGHLIGHTS.map((item) => (
                   <li
                     key={item.id}
-                    className="flex items-start gap-3 p-3 rounded bg-surface-secondary border border-outline-variant"
+                    className="flex items-start gap-3 p-3 rounded-xl bg-white/[0.04] border border-white/10"
                   >
                     {renderHighlightIcon(item.icon, item.accent)}
                     <span className="font-body text-body-md text-on-surface">{item.text}</span>

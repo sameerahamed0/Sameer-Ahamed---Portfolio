@@ -34,7 +34,7 @@ function renderSkillIcon(icon: SkillCategory['icon']) {
 
 export function Skills() {
   return (
-    <section id="skills" className="bg-surface border-b border-outline-variant py-16 md:py-20">
+    <section id="skills" className="bg-surface border-b border-white/10 py-16 md:py-20">
       <div className="max-w-6xl mx-auto px-5 md:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
           <div className="flex flex-col gap-2">
@@ -54,16 +54,16 @@ export function Skills() {
           {SKILL_CATEGORIES.map((category) => {
             const iconBoxClass =
               category.tint === 'cyan'
-                ? 'bg-cyan-tint text-on-cyan-tint'
-                : 'bg-blue-tint text-on-blue-tint';
+                ? 'bg-cyan-tint text-on-cyan-tint border border-primary/25'
+                : 'bg-blue-tint text-on-blue-tint border border-secondary/25';
 
             return (
               <article
                 key={category.id}
-                className="h-full bg-surface-card border border-outline-variant rounded-md p-5 flex flex-col gap-4 card-glow hover:border-primary"
+                className="h-full glass-island rounded-2xl p-5 flex flex-col gap-4 card-glow"
               >
                 <header className="flex items-center gap-3">
-                  <div className={`w-9 h-9 rounded flex items-center justify-center shrink-0 ${iconBoxClass}`}>
+                  <div className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${iconBoxClass}`}>
                     {renderSkillIcon(category.icon)}
                   </div>
                   <h3 className="font-title text-title-md text-on-surface-card">{category.title}</h3>
@@ -72,7 +72,7 @@ export function Skills() {
                   {category.items.map((skill) => (
                     <span
                       key={skill}
-                      className="px-2.5 py-1 rounded-full bg-surface-secondary border border-outline-variant font-label text-label-md text-on-surface"
+                      className="px-2.5 py-1 rounded-full bg-white/[0.05] border border-white/10 font-label text-label-md text-on-surface"
                     >
                       {skill}
                     </span>

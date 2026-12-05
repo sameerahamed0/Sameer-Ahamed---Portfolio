@@ -2,7 +2,7 @@ import { EXPERIENCES } from '../data/portfolioData';
 
 export function Experience() {
   return (
-    <section id="experience" className="bg-surface border-b border-outline-variant py-16 md:py-20">
+    <section id="experience" className="bg-surface border-b border-white/10 py-16 md:py-20">
       <div className="max-w-6xl mx-auto px-5 md:px-8">
         <div className="flex flex-col gap-2 mb-12">
           <span className="font-label text-label-md text-primary uppercase tracking-wider">
@@ -13,13 +13,13 @@ export function Experience() {
           </h2>
         </div>
 
-        <div className="relative pl-6 md:pl-8 border-l border-outline-variant flex flex-col gap-8">
+        <div className="relative pl-6 md:pl-8 border-l border-white/10 flex flex-col gap-8">
           {EXPERIENCES.map((exp) => {
             const isPrimary = exp.accent === 'primary';
             return (
               <article
                 key={exp.id}
-                className="relative bg-surface-card border border-outline-variant rounded-md p-6 flex flex-col gap-3"
+                className="relative glass-island rounded-2xl p-6 flex flex-col gap-3 card-glow"
               >
                 <span
                   className={`absolute -left-[31px] md:-left-[39px] top-7 w-3 h-3 rounded-full ring-4 ring-surface ${
@@ -38,7 +38,7 @@ export function Experience() {
                       {exp.company}
                     </p>
                   </div>
-                  <span className="font-label text-label-md text-on-surface-muted bg-surface-secondary px-3 py-1 rounded-full border border-outline-variant self-start sm:self-center whitespace-nowrap shrink-0 tabular-nums">
+                  <span className="font-label text-label-md text-on-surface-muted bg-white/[0.06] px-3 py-1 rounded-full border border-white/12 self-start sm:self-center whitespace-nowrap shrink-0 tabular-nums">
                     {exp.period}
                   </span>
                 </header>

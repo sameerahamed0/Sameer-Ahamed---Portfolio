@@ -89,7 +89,7 @@ export const PROFILE_DATA = {
   linkedinUrl: 'https://www.linkedin.com/in/sameer-ahamed-s-405485278/',
   resumeUrl: `${import.meta.env.BASE_URL}assets/aistudio/Sameer_Ahamed_AIML_Engineer_Resume_9e7f7c99.pdf`,
   resumeFileName: 'Sameer_Ahamed_AIML_Engineer_Resume.pdf',
-  portraitUrl: `${import.meta.env.BASE_URL}assets/images/profile-portrait.jpg`,
+  portraitUrl: `${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-12-05_at_11.43.45_PM_0e61118a.jpeg`,
 };
 
 export const NAV_LINKS: NavLinkItem[] = [

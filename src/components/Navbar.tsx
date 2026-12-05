@@ -5,6 +5,16 @@ import { NAV_LINKS, PROFILE_DATA } from '../data/portfolioData';
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState<string>('');
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     const sectionIds = NAV_LINKS.map((link) => link.id);
@@ -29,81 +39,107 @@ export function Navbar() {
   }, []);
 
   return (
-    <header className="no-print sticky top-0 z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant">
-      <nav
-        aria-label="Primary Navigation"
-        className="max-w-6xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between gap-4"
+    <header className="no-print fixed top-3.5 md:top-4 inset-x-0 z-50 px-4 pointer-events-none">
+      <div
+        className={`mx-auto pointer-events-auto transition-all duration-300 ease-out ${
+          scrolled ? 'max-w-4xl' : 'max-w-5xl'
+        }`}
       >
-        <a
-          href="#top"
-          className="inline-flex items-center gap-2.5 text-on-surface hover:text-primary transition-colors duration-150 ease-out whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+        <nav
+          aria-label="Primary Navigation"
+          className="glass-island rounded-full px-3 sm:px-4 h-13 md:h-14 flex items-center justify-between gap-4"
         >
-          <span className="w-2.5 h-2.5 rounded-full bg-primary shrink-0" aria-hidden="true" />
-          <span className="font-headline text-title-md tracking-tight">{PROFILE_DATA.name}</span>
-        </a>
-
-        <div className="hidden md:flex items-center gap-6">
-          {NAV_LINKS.map((link) => {
-            const isActive = activeSection === link.id;
-            return (
-              <a
-                key={link.id}
-                href={link.href}
-                className={`font-body text-label-lg transition-colors duration-150 ease-out whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded ${
-                  isActive ? 'text-primary' : 'text-on-surface-muted hover:text-primary'
-                }`}
-              >
-                {link.label}
-              </a>
-            );
-          })}
-        </div>
-
-        <div className="flex items-center gap-3 shrink-0">
+          {/* Brand */}
           <a
-            href="#contact"
-            className="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg transition-opacity duration-150 ease-out hover:opacity-90 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            href="#top"
+            className="inline-flex items-center gap-2 pl-2 pr-1 text-on-surface hover:text-primary transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full"
           >
-            Hire Me
+            <span className="font-headline text-title-md tracking-tight">{PROFILE_DATA.name}</span>
           </a>
 
-          <button
-            id="mobile-menu-toggle"
-            type="button"
-            aria-label="Toggle navigation menu"
-            aria-expanded={mobileMenuOpen}
-            aria-controls="mobile-menu"
-            onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-card text-on-surface-card border border-outline-variant hover:border-primary transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          >
-            {mobileMenuOpen ? <X className="w-5 h-5" aria-hidden="true" /> : <Menu className="w-5 h-5" aria-hidden="true" />}
-          </button>
-        </div>
-      </nav>
-
-      {mobileMenuOpen && (
-        <div
-          id="mobile-menu"
-          className="md:hidden bg-surface-secondary border-t border-outline-variant px-5 py-4"
-        >
-          <div className="flex flex-col gap-3">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.id}
-                href={link.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className={`py-2 font-body text-body-md transition-colors duration-150 ${
-                  link.id === 'contact'
-                    ? 'text-primary font-medium'
-                    : 'text-on-surface hover:text-primary'
-                }`}
-              >
-                {link.id === 'education' ? 'Education & Certifications' : link.id === 'contact' ? 'Contact Me' : link.label}
-              </a>
-            ))}
+          {/* Floating iOS Gesture Pill Links */}
+          <div className="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/[0.04] border border-white/[0.06]">
+            {NAV_LINKS.map((link) => {
+              const isActive = activeSection === link.id;
+              return (
+                <a
+                  key={link.id}
+                  href={link.href}
+                  className={`px-3.5 py-1.5 rounded-full font-body text-[13.5px] font-medium transition-all duration-200 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
+                    isActive
+                      ? 'bg-white/14 text-primary shadow-[inset_0_1px_0_rgba(255,255,255,0.16)]'
+                      : 'text-on-surface-muted hover:text-on-surface hover:bg-white/[0.06]'
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </div>
-        </div>
-      )}
+
+          {/* Primary Action + Mobile Trigger */}
+          <div className="flex items-center gap-2 shrink-0">
+            <a
+              href="#contact"
+              className="hidden sm:inline-flex items-center justify-center px-4 py-1.5 rounded-full bg-primary text-on-primary font-body text-label-lg transition-all duration-150 hover:opacity-90 active:scale-[0.98] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              Hire Me
+            </a>
+
+            <button
+              id="mobile-menu-toggle"
+              type="button"
+              aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-menu"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/[0.08] text-on-surface border border-white/12 hover:border-primary transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
+              {mobileMenuOpen ? (
+                <X className="w-[18px] h-[18px]" aria-hidden="true" />
+              ) : (
+                <Menu className="w-[18px] h-[18px]" aria-hidden="true" />
+              )}
+            </button>
+          </div>
+        </nav>
+
+        {/* Floating iOS-style Mobile Sheet */}
+        {mobileMenuOpen && (
+          <div
+            id="mobile-menu"
+            className="md:hidden mt-2.5 glass-island rounded-3xl px-4 pt-3 pb-3.5"
+          >
+            <div className="flex flex-col gap-1">
+              {NAV_LINKS.map((link) => {
+                const isActive = activeSection === link.id;
+                return (
+                  <a
+                    key={link.id}
+                    href={link.href}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`px-3.5 py-2.5 rounded-2xl font-body text-body-md transition-colors duration-150 ${
+                      isActive || link.id === 'contact'
+                        ? 'bg-white/10 text-primary font-medium'
+                        : 'text-on-surface hover:bg-white/[0.06] hover:text-primary'
+                    }`}
+                  >
+                    {link.id === 'education'
+                      ? 'Education & Certifications'
+                      : link.id === 'contact'
+                        ? 'Contact Me'
+                        : link.label}
+                  </a>
+                );
+              })}
+            </div>
+            {/* iPhone gesture home-bar affordance */}
+            <div className="mt-3 flex justify-center" aria-hidden="true">
+              <span className="w-12 h-1 rounded-full bg-white/25" />
+            </div>
+          </div>
+        )}
+      </div>
     </header>
   );
 }
