@@ -49,6 +49,11 @@ export interface ProjectItem {
   notesTitle?: string;
   notesBody?: string;
   notesToggleLabel?: string;
+  paperUrl?: string;
+  paperFileName?: string;
+  paperTitle?: string;
+  paperVenue?: string;
+  paperAbstract?: string;
   stack: string[];
 }
 
@@ -272,6 +277,13 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'A real-time computer vision system designed to detect abnormal falls and improve worker safety in hazardous mining environments.',
     githubUrl: 'https://github.com/sameerahamed0',
+    paperUrl: `${import.meta.env.BASE_URL}assets/aistudio/YOLO_Mine_Safe__Paper__5c7e3085.pdf`,
+    paperFileName: 'YOLO-MineSafe_IJSART_Research_Paper.pdf',
+    paperTitle:
+      'YOLO-MineSafe: A Vision-Based Abnormal Fall Detection and Emergency Alert Framework for Isolated Mining Workers',
+    paperVenue: 'IJSART · ISSN [ONLINE]: 2395-1052',
+    paperAbstract:
+      'Processes continuous mine surveillance video through a fine-tuned YOLOv8n model with posture-motion analysis, a 20-frame confirmation window at ≥0.4 confidence, and automated multi-channel alerts (annotated email, SMS, and local audio alarm).',
     pipelineLabel: 'Real-Time Inference Workflow',
     pipelineArrowColor: 'secondary',
     pipeline: [
